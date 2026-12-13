@@ -1,4 +1,4 @@
-# SecretPlay
+# SecretChat
 
 A private, two-device messenger for Android with a small game in front of it.
 One authorised phone per person, end-to-end encrypted text and voice, **no stored
@@ -71,7 +71,7 @@ the tests, bundles with `--dry-run`, then deploys. Paste the printed
 
 The configured GitHub repository is:
 
-https://github.com/saayedh/chatMakhfee
+https://github.com/sadat113/SecretChat
 
 GitHub Actions has exactly one job: build the Android debug APK and upload it as the `SecretPlay-Android-APK` artifact. It runs after a push to `main` or a manual `workflow_dispatch` request. It does not run backend tests, deploy Cloudflare, configure secrets, start the laptop server, or publish GitHub Releases.
 
