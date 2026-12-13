@@ -1,4 +1,4 @@
-# SecretPlay — Security Policy
+# SecretChat — Security Policy
 
 SecretPlay is a **personal, two-device** Android application. It is not a public
 messaging platform and it makes no attempt to hide itself from Android. It
